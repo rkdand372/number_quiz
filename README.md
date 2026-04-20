@@ -1,6 +1,7 @@
 # number_quiz
 
 A new Flutter project.
+API 호출로 만들어보는 숫자퀴즈 앱(연습용)
 
 ## Getting Started
 
